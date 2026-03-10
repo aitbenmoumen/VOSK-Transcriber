@@ -1,0 +1,13 @@
+vosk==0.3.45
+
+# Audio capture (install at least one)
+sounddevice==0.5.1        
+numpy==1.26.4             
+pyaudio==0.2.14           
+
+requests==2.32.3
+
+fastmcp>=0.4.0
+mcp>=1.0.0
+
+python-dotenv==1.0.1
